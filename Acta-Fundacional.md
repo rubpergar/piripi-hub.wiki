@@ -24,7 +24,7 @@ A cada WorkItem se le ha asociado un número específico empezando desde los que
 
 Con el objetivo de mantener un flujo de trabajo organizado y eficiente en el desarrollo del proyecto, se establece la siguiente política de ramificación:
 
-1. **Rama por WorkItem**
+### 1. **Rama por WorkItem**
 
 Por cada WorkItem se creará una rama específica.
 
@@ -32,7 +32,7 @@ El nombre de la rama seguirá esta estructura: `WIn-NombreWorkItem` siendo **n**
 
 Una vez finalizado, probado y sus resultados sean positivos, la rama asociada al WorkItem será cerrada mediante un Pull Request (PR) hacia la rama `develop`.
 
-2. **Rama por Incidencia**
+### 2. **Rama por Incidencia**
 
 Una vez las ramas correspondiente a los distintos WorkItems se hayan cerrado y surja alguna incidencia con alguno de ellos se creará una rama específica para resolverlo.
 
@@ -40,25 +40,25 @@ Para cada incidencia reportada, se creará una rama específica con el siguiente
 
 Esta rama se cerrará una vez que la incidencia esté completamente resuelta y validada.
 
-3. **Rama para Gestión de Workflows**
+### 3. **Rama para Gestión de Workflows**
 
 Se dispondrá de una rama específica dedicada a la gestión de workflows (automatizaciones y configuraciones relacionadas con CI).
 
 Los cambios en esta rama se someterán a revisiones y pruebas antes de ser integrados en ramas superiores.
 
-4. **Rama para Despliegue de Docker**
+### 4. **Rama para Despliegue de Docker**
 
 Se creará una rama específica para gestionar el despliegue de Docker.
 
 Una vez completado el despliegue de Docker y verificada su correcta operación, esta rama será cerrada.
 
-5. **Rama Develop**
+### 5. **Rama Develop**
 
 La rama develop servirá como el punto de integración para todos los cambios implementados y aprobados.
 
 Todos los desarrolladores deben volcar sus cambios bien implementados y probados en esta rama para que otros compañeros puedan descargarlos y trabajar con ellos.
 
-6. **Rama Main**
+### 6. **Rama Main**
 
 La rama main será la rama principal del proyecto.
 

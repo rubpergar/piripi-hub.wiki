@@ -17,24 +17,73 @@
     Work Item: principal WI del que se ha hecho cargo el miembro del proyecto.
 
 # Resumen ejecutivo
-El informe documenta el desarrollo del proyecto UVLHub, una plataforma innovadora que aborda problemas clave en la gestión de datasets científicos, como la pérdida, corrupción o falta de accesibilidad. Este proyecto, alineado con los principios de Ciencia Abierta, proporciona una solución modular que promueve la reutilización de datos y facilita su análisis en entornos colaborativos.
+Este documento presenta el progreso alcanzado en el desarrollo de la plataforma UVLHub, concebida como una solución que mejore la administración de conjuntos de datos científicos. El proyecto pone el foco en la preservación, accesibilidad y calidad de los datos, ofreciendo un entorno modular orientado a la Ciencia Abierta, donde la colaboración y la reutilización de información son ejes centrales.
 
-El desarrollo de UVLHub se llevó a cabo mediante una planificación detallada y una ejecución modular, asegurando que cada componente pudiera operar de manera independiente y en conjunto. Los resultados obtenidos demuestran la capacidad del sistema para gestionar de manera eficiente múltiples tipos de datasets, brindando herramientas avanzadas para búsqueda, análisis y visualización. Este informe también detalla los retos encontrados durante el desarrollo y las estrategias implementadas para superarlos.
+La construcción de UVLHub se efectuó mediante una planificación meticulosa, dividiendo el trabajo en componentes autónomos que, a su vez, funcionan de manera integrada. Los resultados confirman la capacidad del sistema para procesar diferentes tipos de datasets, brindando herramientas para filtrarlos, analizarlos y visualizarlos de manera sencilla y eficiente. Además, se incluyen detalles sobre los obstáculos encontrados a lo largo del desarrollo y las estrategias adoptadas para superarlos con éxito.
 
-El trabajo realizado establece una base sólida para futuras extensiones del sistema, como el soporte para tipos de datos adicionales, integración con herramientas de análisis automatizado y la expansión de características orientadas a la colaboración científica.
+Este informe sienta las bases para futuras expansiones, permitiendo incorporar nuevos formatos de datos, integrar procesos de análisis automatizado y mejorar funcionalidades orientadas a la colaboración científica.
+
 
 # Descripción del sistema
+UVLHub es un repositorio especializado en la consolidación y administración de datasets de diversas áreas científicas (desde genómica hasta series temporales o información geoespacial). Fiel a los principios de la Ciencia Abierta, UVLHub promueve la transparencia, la reproducibilidad y la colaboración. Entre sus principales características destacan:
+
+- **Subida de datasets:** Los usuarios pueden cargar datos verificando su formato y coherencia.
+- **Gestión de metadatos:** Cada conjunto de datos cuenta con información completa sobre su procedencia, formato, contexto y utilidad.
+- **Búsqueda avanzada:** Posibilita filtrar el contenido por tipo de dato, fecha de carga, origen u otras palabras clave.
+- **Análisis y visualización:** Se incluyen herramientas gráficas e interactivas que facilitan la interpretación de los datos.
+- **Extensibilidad:** El diseño modular permite añadir nuevas funcionalidades conforme evolucione la comunidad o surjan nuevas necesidades.
+
+La plataforma proporciona una interfaz intuitiva apta para usuarios con diferentes niveles técnicos, garantizando la eficiencia en el manejo y aprovechamiento de la información.
+
+## Visión General
+El propósito de UVLHub es ofrecer un repositorio unificado para la gestión, creación y exploración de modelos de características en formato UVL. Este sistema integra tecnologías web y APIs REST, en una arquitectura modular que permite incorporar nuevas capacidades sin alterar su base.
+
+
+## Arquitectura del Sistema
+UVLHub adopta una arquitectura cliente-servidor basada en Flask para el backend, conectando diferentes servicios:
+
+- **Aplicación Web (Flask + HTML/JS):** Núcleo funcional donde el usuario interactúa con el sistema.
+- **Almacenamiento (MariaDB):** Base de datos que resguarda la información.
+- **API REST Interna:** Interfaz que comunica el sistema con servicios externos, como Zenodo para ciencia abierta y Flamapy para análisis especializados.
+- **Integración con Flamapy:** Herramientas adicionales para examinar modelos de características.
+- **Interfaz de Usuario Web:** Permite la interacción fluida con el navegador, brindando una experiencia ágil y dinámica.
+
+
+El sistema se divide en módulos que gestionan distintas funcionalidades:
+
+- **Auth:** Controla autenticación, registro y seguridad de los accesos.
+- **Profile:** Permite a los usuarios consultar y modificar información personal.
+- **Dataset:** Módulo principal para la creación, edición y exploración de datasets.
+- **Public y Teams:** Facilitan la creación de comunidades y el trabajo colaborativo.
+- **Flamapy:** Ofrece análisis avanzados de modelos.
+- **Webhook:** Soporta la integración con servicios externos y la automatización.
+
 
 # Visión global del proceso de desarrollo
 
+El proceso de desarrollo se articuló en torno a la planificación modular, integración continua, revisiones de código y retroalimentación constante. Este enfoque garantizó la calidad del producto final y la adaptación a medida que las necesidades evolucionaban.
+
 # Entorno de desarrollo
 
-# Ejercicio de propuesta de cambio
-El proceso de gestión de cambios se basó en un enfoque colaborativo:
+El equipo empleó un entorno de desarrollo con herramientas modernas, integración continua, control de versiones y entorno de pruebas automatizadas. Esto promovió un ciclo de desarrollo más ágil, con retroalimentación temprana y reducción de riesgos.
 
-    Identificación: Los miembros del equipo proponían mejoras o nuevas funcionalidades en reuniones semanales.
-    Evaluación: Cada propuesta se evaluaba según su impacto, complejidad y tiempo de implementación.
-    Implementación: En caso de aprobación, los miembros responsables trabajaban en el desarrollo de la funcionalidad, siguiendo las mejores prácticas de programación.
-    Documentación: Cada cambio se documentaba para garantizar la trazabilidad y facilitar el mantenimiento futuro. Ejemplo de cambio implementado: la adición de filtros avanzados para categorizar y buscar datasets, mejorando significativamente la experiencia del usuario.
+# Ejercicio de propuesta de cambio
+
+La gestión de cambios siguió un procedimiento colaborativo:
+
+1. **Identificación:** Los integrantes proponían mejoras o nuevas características en reuniones periódicas.
+2. **Evaluación:** Cada propuesta se valoraba según su impacto, complejidad y plazo.
+3. **Implementación:** Si la idea era aceptada, se desarrollaba siguiendo pautas de codificación y control de calidad.
+4. **Documentación:** Cada ajuste o nueva funcionalidad se registraba, asegurando trazabilidad y mantenimiento a largo plazo.
+
+Un ejemplo fue la incorporación de filtros avanzados que agilizaron la búsqueda de datasets, mejorando notablemente la experiencia del usuario.
 
 # Conclusiones y trabajo futuro
+UVLHub constituye un paso adelante en la gestión de datasets científicos, ofreciendo una base sólida para futuros avances. Áreas a explorar incluyen:
+
+- **Automatización del análisis:** Añadir herramientas estadísticas básicas integradas.
+- **Mayor variedad de datos:** Incluir soporte para formatos específicos (multimedia, simulaciones, más tipos de series temporales).
+- **Integración con plataformas externas:** Extender la interoperabilidad y el alcance de UVLHub.
+- **Optimización de la búsqueda:** Incrementar la velocidad y precisión del motor de búsqueda para grandes volúmenes de información.
+
+Esta perspectiva garantiza la evolución continua de UVLHub como una herramienta clave para la Ciencia Abierta.

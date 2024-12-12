@@ -61,7 +61,7 @@ Para mantener un historial de commits claro, organizado y consistente, se establ
 
 5. **Nota de Pie** (Opcional): Utilizada para referencias especiales como BREAKING CHANGE (cuando un cambio introduce incompatibilidades).
 
-## Enumeración de los WorkItems
+## 5. Enumeración de los WorkItems
 A cada WorkItem se le ha asociado un número específico empezando desde los que poseen dificultad `High` hasta aquellos con dificultad `Low`. Excepto el WI de Fakenodo que se comunicó posteriormente y se añadió al último elemento de la lista.
 
 1. **Search Queries:** "_As a user I want to be able to query the repo in a way that allows me to bring me a set of models, or even download them all."_
@@ -78,7 +78,7 @@ A cada WorkItem se le ha asociado un número específico empezando desde los que
 
 7. **Fakenodo**
 
-## Política de ramificación
+## 6. Política de ramificación
 
 Con el objetivo de mantener un flujo de trabajo organizado y eficiente en el desarrollo del proyecto, se establece la siguiente política de ramificación:
 
@@ -125,7 +125,7 @@ Cada PR mergeado a esta rama generará automáticamente una nueva release.
 Solo se realizará el merge en main de cambios previamente aprobados y que hayan pasado por las etapas de desarrollo y revisión en ramas inferiores.
 
 
-## Política de issues/incidencias
+## 7. Política de issues/incidencias
 
 A continuación se describen los aspectos acordados para la gestión de tareas e incidencias, con el objetivo de organizar, priorizar y resolver problemas de manera eficiente.
 
@@ -177,7 +177,7 @@ Se empleará la estrategia de hipótesis-experimento para diagnosticar el origen
 
 > Leer detenidamente el apartado “Plantilla Issues”.
 
-## Gestión del código fuente
+## 8. Gestión del código fuente
 
 A continuación se describen los aspectos acordados para la gestión del código fuente del proyecto, con el objetivo de trabajar de manera homogénea, ordenada y garantizar la máxima calidad.
 
@@ -221,7 +221,7 @@ Se utilizará **Conventional Commits**, una convención en el formato de los men
 
 Se usará GitHub y Git (integrado en Visual Studio Code) para la gestión de versiones, además como convención se usará `snake_case`.
 
-## Pruebas Automáticas
+## 9. Pruebas Automáticas
 
 A continuación se detalla la estrategia de pruebas automáticas que se empleará para asegurar la calidad, fiabilidad y rendimiento del software en cada etapa del proyecto.
 
@@ -250,9 +250,9 @@ Se empleará **Selenium IDE** para validar el correcto funcionamiento y la exper
 
 Por cada **workitem**, se analizará la cobertura de código utilizando **Codacy**. Esta herramienta proporcionará métricas claras para identificar áreas que requieran mayor atención, asegurando así una cobertura adecuada y una mayor calidad del software.
 
-## Automatización de la entrega y despliegue
+## 10. Automatización de la entrega y despliegue
 
-## Automatización de la integración
+## 11. Automatización de la integración
 Para mantener la calidad del código y garantizar una integración coherente a lo largo del proyecto, se utilizarán **GitHub Actions** como plataforma principal de CI/CD.
 
 ### 🎯 Objetivo
@@ -274,7 +274,7 @@ El objetivo de la automatización de la integración es **facilitar a los desarr
 
 La automatización de la integración con GitHub Actions, junto con el análisis de cobertura de Codacy y la distribución a través de Docker, nos proporcionará un flujo de trabajo más confiable, reduciremos así la intervención manual, también se minimizarán errores y asegura entregas regulares y de calidad.
 
-# Plantilla PR
+# 12. Plantilla PR
 ## 📝 Título de la Pull Request
 
 Utiliza la convención de Conventional Commits para el título.  
@@ -309,7 +309,7 @@ Referencia a los issues relacionados para facilitar el seguimiento. Utiliza pala
 **Ejemplo:**  
 Closes #<nº-issue>
 
-# Plantilla Issues
+# 13. Plantilla Issues
 Esta plantilla se proporciona en formato YAML en GitHub para issues de tipo bug (incidencia) y feature (funcionalidad), disponibles para seleccionar en *Issues > New issue*.
 
 ## 📝 Título del Issue

@@ -3,6 +3,39 @@
 ## Gestión de conflictos
 ## Políticas de mensajes de commit
 
+Para mantener un historial de commits claro, organizado y consistente, se establece el uso obligatorio del estándar Conventional Commits. Este sistema asegura que los mensajes de commit sean descriptivos y fáciles de entender, facilitando tanto el trabajo en equipo como la automatización de procesos.
+
+### Formato de los Mensajes de Commit
+
+<tipo>[alcance opcional]: <descripción corta>
+
+[cuerpo opcional]
+
+[nota de pie opcional]
+
+### Componentes del Mensaje
+
+1. **Tipo:** El tipo es obligatorio y describe la categoría del cambio realizado. Los valores permitidos son:
+
+    `feat`: Incorporación de una nueva funcionalidad.
+    `fix`: Corrección de errores o bugs.
+    `docs`: Cambios relacionados con documentación (e.g., README, comentarios).
+    `style`: Cambios en el formato, espacios, puntos y comas, etc., que no afectan el código funcional.
+    `refactor`: Cambios que mejoran el código sin alterar su comportamiento (e.g., refactorización).
+    `test`: Adición o modificación de pruebas.
+    `chore`: Cambios en tareas de mantenimiento o configuración (e.g., actualizaciones de dependencias).
+    `perf`: Mejoras en el rendimiento.
+    `ci`: Cambios en los procesos de integración continua.
+    `build`: Cambios que afectan el sistema de construcción o dependencias externas.
+
+2. **Alcance** (Opcional): Indica la parte específica del proyecto que se ve afectada. Ejemplo: feat(api):.
+
+3. **Descripción Corta:** Una frase breve y concisa que describa el cambio realizado.
+
+4. **Cuerpo del Commit** (Opcional)**:** Explicación detallada del cambio, incluyendo razones y contexto, si es necesario.
+
+5. **Nota de Pie** (Opcional): Utilizada para referencias especiales como BREAKING CHANGE (cuando un cambio introduce incompatibilidades).
+
 ## Enumeración de los WorkItems
 A cada WorkItem se le ha asociado un número específico empezando desde los que poseen dificultad `High` hasta aquellos con dificultad `Low`. Excepto el WI de Fakenodo que se comunicó posteriormente y se añadió al último elemento de la lista.
 

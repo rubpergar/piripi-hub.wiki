@@ -79,11 +79,23 @@ La gestión de cambios siguió un procedimiento colaborativo:
 Un ejemplo fue la incorporación de filtros avanzados que agilizaron la búsqueda de datasets, mejorando notablemente la experiencia del usuario.
 
 # Conclusiones y trabajo futuro
-UVLHub constituye un paso adelante en la gestión de datasets científicos, ofreciendo una base sólida para futuros avances. Áreas a explorar incluyen:
+La experiencia acumulada durante el desarrollo de UVLHub ha permitido comprobar la relevancia de una plataforma centralizada para la gestión de datos científicos, favoreciendo la colaboración, transparencia y eficiencia en su manejo. El enfoque modular y escalable del sistema, junto con sus capacidades de búsqueda, análisis y visualización, han demostrado ser un punto de partida sólido para abordar las crecientes demandas de la comunidad científica.
 
-- **Automatización del análisis:** Añadir herramientas estadísticas básicas integradas.
-- **Mayor variedad de datos:** Incluir soporte para formatos específicos (multimedia, simulaciones, más tipos de series temporales).
-- **Integración con plataformas externas:** Extender la interoperabilidad y el alcance de UVLHub.
-- **Optimización de la búsqueda:** Incrementar la velocidad y precisión del motor de búsqueda para grandes volúmenes de información.
+De cara al futuro, se vislumbran diversas líneas de mejora y expansión:
 
-Esta perspectiva garantiza la evolución continua de UVLHub como una herramienta clave para la Ciencia Abierta.
+- **Mejora de la Experiencia de Usuario:**  
+  Incorporar elementos de diseño más intuitivos y accesibles, así como nuevas herramientas de asistencia que orienten al usuario en la explotación óptima de los datos.
+
+- **Integración de Algoritmos de IA:**  
+  Implementar métodos de aprendizaje automático y análisis avanzado, permitiendo la detección automática de patrones, anomalías o relaciones complejas en los datasets.
+
+- **Mayor Énfasis en la Seguridad y Privacidad:**  
+  Reforzar las medidas de protección de datos, asegurando la confidencialidad y el cumplimiento de normativas científicas y legales, especialmente al manejar información sensible.
+
+- **Ampliación de Módulos Especializados:**  
+  Desarrollar y añadir módulos orientados a dominios específicos (e.g., datos climáticos, genómicos, satelitales), adaptando la plataforma a campos de investigación con necesidades particulares.
+
+- **Incremento de la Escalabilidad:**  
+  Optimizar la arquitectura para manejar volúmenes de datos en constante crecimiento, manteniendo la velocidad de respuesta y la estabilidad del sistema aun en escenarios de alta demanda.
+
+Estas propuestas apuntan a que UVLHub continúe evolucionando y consolidándose como una referencia en la gestión de datos científicos, ofreciendo un entorno flexible, seguro y escalable para las necesidades cambiantes de la investigación actual y futura.

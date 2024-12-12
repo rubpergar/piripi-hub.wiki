@@ -205,12 +205,60 @@ Se utilizará **Conventional Commits**, una convención en el formato de los men
 
 > Leer detenidamente el apartado “Plantilla PR”.
 
+Se usará GitHub y Git (integrado en Visual Studio Code) para la gestión de versiones, además como convención se usará `snake_case`.
 
-## Pruebas automáticas
+## Pruebas Automáticas
 
+A continuación se detalla la estrategia de pruebas automáticas que se empleará para asegurar la calidad, fiabilidad y rendimiento del software en cada etapa del proyecto.
+
+### 🎯 Objetivo
+
+El objetivo de las pruebas automáticas es validar el correcto funcionamiento de las funcionalidades, garantizar la robustez ante situaciones adversas y asegurar una alta cobertura de código. De esta forma, se facilita la detección temprana de errores y se mejora la mantenibilidad del proyecto.
+
+### 🧪 Tipos de Pruebas
+
+#### 🧪 Pruebas Unitarias con Pytest
+
+Se realizarán pruebas unitarias utilizando **pytest** para evaluar funciones y módulos individuales:
+
+- **Casos positivos:** Verificar el comportamiento esperado bajo condiciones normales.
+- **Casos negativos:** Cuando sea posible, probar situaciones de error, entradas inválidas y escenarios extremos, garantizando así la robustez del sistema.
+
+#### 🏗️ Pruebas de Carga y Rendimiento con Locust
+
+Con **Locust** se evaluará el rendimiento de la aplicación bajo distintas cargas de trabajo. Estas pruebas permiten identificar cuellos de botella y asegurar una experiencia fluida para el usuario final.
+
+#### 👀 Pruebas de Interfaz con Selenium IDE
+
+Se empleará **Selenium IDE** para validar el correcto funcionamiento y la experiencia de usuario en la interfaz gráfica. Esto incluye verificar flujos, interacciones y la usabilidad general en navegadores web.
+
+#### 📊 Cobertura de Código con Codacy
+
+Por cada **workitem**, se analizará la cobertura de código utilizando **Codacy**. Esta herramienta proporcionará métricas claras para identificar áreas que requieran mayor atención, asegurando así una cobertura adecuada y una mayor calidad del software.
 
 ## Automatización de la entrega y despliegue
+
 ## Automatización de la integración
+Para mantener la calidad del código y garantizar una integración coherente a lo largo del proyecto, se utilizarán **GitHub Actions** como plataforma principal de CI/CD.
+
+### 🎯 Objetivo
+
+El objetivo de la automatización de la integración es **facilitar a los desarrolladores la incorporación de nuevo código**, automatizar pruebas y todos aquellos procesos repetitivos, con el fin de **trabajar con mayor agilidad y eficiencia en el desarrollo de funcionalidades**. De este modo, evitamos la introducción de errores en la rama principal (**main**) y mantenemos un flujo de trabajo fluido y seguro.
+
+### ⚙️ Workflows
+
+- **Validación antes de integración en main y develop:**  
+  Se configurarán **workflows** que se activarán al intentar fusionar cambios en la rama **main** y **develop**, verificando la calidad del código, la ejecución correcta de las pruebas, que no haya conflictos para los demás desarrolladores y el cumplimiento de los criterios definidos antes de generar una nueva versión.
+
+- **Cobertura con Codacy:**  
+  Adicionalmente, se implementarán **workflows** para integrar **Codacy**, analizando la cobertura de código y generando reportes que ayuden a identificar áreas de mejora en cuanto a pruebas y calidad.
+
+- **Despliegue con Docker:**  
+  Para el proceso de despliegue, se emplearán **workflows** que, una vez aprobados y validados todos los cambios, construirán y publicarán las imágenes Docker necesarias. De esta forma, garantizamos un entorno de ejecución homogéneo y fácil de replicar en distintos entornos.
+
+## 🚀 Beneficios
+
+La automatización de la integración con GitHub Actions, junto con el análisis de cobertura de Codacy y la distribución a través de Docker, nos proporcionará un flujo de trabajo más confiable, reduciremos así la intervención manual, también se minimizarán errores y asegura entregas regulares y de calidad.
 
 # Plantilla PR
 ## 📝 Título de la Pull Request

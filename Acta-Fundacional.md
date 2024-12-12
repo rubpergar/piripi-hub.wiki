@@ -1,7 +1,18 @@
-## Participantes
-## Índice
-## Gestión de conflictos
-## Políticas de mensajes de commit
+## 1. Participantes
+
+- ALORS ROMERO, DANIEL
+- BAÑOS BOTÓN, JOSÉ RAMÓN
+- NUNES RUIZ, JAVIER
+- PEREZ GARRIDO, RUBÉN
+- RUS MORALES, SONIA MARÍA
+- SÁNCHEZ MÁRQUEZ, JULIA
+
+## 2. Índice
+
+## 3. Gestión de conflictos
+
+
+## 4. Políticas de mensajes de commit
 
 Para mantener un historial de commits claro, organizado y consistente, se establece el uso obligatorio del estándar Conventional Commits. Este sistema asegura que los mensajes de commit sean descriptivos y fáciles de entender, facilitando tanto el trabajo en equipo como la automatización de procesos.
 
@@ -101,6 +112,55 @@ Solo se realizará el merge en main de cambios previamente aprobados y que hayan
 
 
 ## Política de issues/incidencias
+
+A continuación se describen los aspectos acordados para la gestión de tareas e incidencias, con el objetivo de organizar, priorizar y resolver problemas de manera eficiente.
+
+### Plantilla de Issues
+
+Es imprescindible leer detenidamente el documento “Plantilla issues” antes de comenzar a trabajar.
+
+### Gestión de tareas
+
+Para la gestión de tareas se utilizará el tablero kanban de GitHub disponible en la pestaña “Projects” del repositorio. En el contexto de desarrollo de software, las **tareas** son equivalentes a **issues**.
+
+#### Prioridad
+
+La prioridad determina el orden de realización de las tareas según su urgencia. Está relacionada con la dificultad de la tarea: a mayor dificultad, mayor prioridad, para garantizar el cumplimiento de plazos.
+
+- High
+- Medium
+- Low
+
+#### Estado
+
+El estado refleja la situación actual de la tarea en su ciclo de vida:
+
+- **To Do**: Tareas definidas pendientes de realizar.
+- **In Progress**: Tareas en desarrollo. Al entrar en este estado, se deberá crear una rama asociada. Una misma persona no puede tener dos tareas en este estado simultáneamente.
+- **In Review**: Tareas pendientes de revisión por al menos un miembro distinto al autor de la tarea. Aquí se creará la pull request asociada para aprobación y aceptación.
+- **Done**: Tareas finalizadas y revisadas. Cuando se acepte la pull request, la tarea pasará automáticamente a este estado, cerrándose.
+
+#### Tipo (label)
+
+Las tareas se etiquetarán según su tipo:
+
+- **enhancement**
+- **test**
+- **bug**
+- **ci**
+- **documentation**
+
+#### Roles
+
+- **Coordinador**: Persona encargada de la gestión de tareas y el cumplimiento de plazos.
+- **Desarrollador/Documentador**: Todos los miembros del equipo desempeñarán estos roles.
+
+### Gestión de incidencias
+
+La gestión de incidencias se realizará mediante una plantilla que detallará la incidencia detectada, permitiendo su pronta solución. A partir de la información de la plantilla, se realizarán los pasos para reproducir el error.
+
+Se empleará la estrategia de hipótesis-experimento para diagnosticar el origen del error. Una vez identificado, se procederá a su corrección y, tras el merge de los cambios, se analizará el proceso de resolución para mejorar la agilidad y eficacia en futuras incidencias.
+
 ## Gestión del código fuente
 ## Pruebas automáticas
 ## Automatización de la entrega y despliegue

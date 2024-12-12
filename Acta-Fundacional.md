@@ -7,11 +7,11 @@ Para mantener un historial de commits claro, organizado y consistente, se establ
 
 ### Formato de los Mensajes de Commit
 
-<tipo>[alcance opcional]: <descripción corta>
+`<tipo>[alcance opcional]: <descripción corta>`
 
-[cuerpo opcional]
+`[cuerpo opcional]`
 
-[nota de pie opcional]
+`[nota de pie opcional]`
 
 ### Componentes del Mensaje
 

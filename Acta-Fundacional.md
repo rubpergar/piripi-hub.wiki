@@ -6,17 +6,17 @@
 ## Enumeración de los WorkItems
 A cada WorkItem se le ha asociado un número específico empezando desde los que poseen dificultad `High` hasta aquellos con dificultad `Low`. Excepto el WI de Fakenodo que se comunicó posteriormente y se añadió al último elemento de la lista.
 
-1. **Search Queries:** "As a user I want to be able to query the repo in a way that allows me to bring me a set of models, or even download them all."
+1. **Search Queries:** "_As a user I want to be able to query the repo in a way that allows me to bring me a set of models, or even download them all."_
 
-2. **Advanced Filtering:** "As a user I want to filter by number of features, number of products, etc. to obtain datasets according to my needs."
+2. **Advanced Filtering:** "_As a user I want to filter by number of features, number of products, etc. to obtain datasets according to my needs._"
 
-3. **Download All:** "As a user, I want a ‘Download all’ button somewhere that downloads ALL datasets with ALL models and in ALL formats."
+3. **Download All:** "_As a user, I want a ‘Download all’ button somewhere that downloads ALL datasets with ALL models and in ALL formats._"
 
-4. **Rate datasets / models:** "As a user I want to be able to rate the datasets and/or feature models in the repo."
+4. **Rate datasets / models:** "_As a user I want to be able to rate the datasets and/or feature models in the repo._"
 
-5. **View User Profile:** "As a user I want to be able to click on a profile and see his uploaded datasets."
+5. **View User Profile:** "_As a user I want to be able to click on a profile and see his uploaded datasets._"
 
-6. **Remember my password:** "As a user, I want to remember my password."
+6. **Remember my password:** "_As a user, I want to remember my password._"
 
 7. **Fakenodo**
 

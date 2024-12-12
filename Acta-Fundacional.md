@@ -2,7 +2,62 @@
 ## Índice
 ## Gestión de conflictos
 ## Políticas de mensajes de commit
+
+## Enumeración de los WorkItems
+A cada WorkItem se le ha asociado un número específico empezando desde los que poseen dificultad `High` hasta aquellos con dificultad `Low`. Excepto el WI de Fakenodo que se comunicó posteriormente y se añadió al último elemento de la lista.
+
+1. Search Queries: "As a user I want to be able to query the repo in a way that allows me to bring me a set of models, or even download them all."
+
+2. Advanced Filtering: "As a user I want to filter by number of features, number of products, etc. to obtain datasets according to my needs."
+
+3. Download All: "As a user, I want a ‘Download all’ button somewhere that downloads ALL datasets with ALL models and in ALL formats."
+
+4. Rate datasets / models: "As a user I want to be able to rate the datasets and/or feature models in the repo."
+
+5. View User Profile: "As a user I want to be able to click on a profile and see his uploaded datasets."
+
+6. Remember my password: "As a user, I want to remember my password."
+
+7. Fakenodo
+
 ## Política de ramificación
+
+Con el objetivo de mantener un flujo de trabajo organizado y eficiente en el desarrollo del proyecto, se establece la siguiente política de ramificación:
+
+1. **Rama por WorkItem**
+
+Por cada WorkItem se creará una rama específica.
+
+El nombre de la rama seguirá esta estructura: `WIn-NombreWorkItem` siendo **n** el número del WorkItem asociado anteriormente.
+
+Una vez finalizado, probado y sus resultados sean positivos, la rama asociada al WorkItem será cerrada mediante un Pull Request (PR) hacia la rama `develop`.
+
+2. **Rama para Gestión de Workflows**
+
+Se dispondrá de una rama específica dedicada a la gestión de workflows (automatizaciones y configuraciones relacionadas con CI).
+
+Los cambios en esta rama se someterán a revisiones y pruebas antes de ser integrados en ramas superiores.
+
+3. **Rama para Despliegue de Docker**
+
+Se creará una rama específica para gestionar el despliegue de Docker.
+
+Una vez completado el despliegue de Docker y verificada su correcta operación, esta rama será cerrada.
+
+4. **Rama Develop**
+
+La rama develop servirá como el punto de integración para todos los cambios implementados y aprobados.
+
+Todos los desarrolladores deben volcar sus cambios bien implementados y probados en esta rama para que otros compañeros puedan descargarlos y trabajar con ellos.
+
+5. **Rama Main**
+
+La rama main será la rama principal del proyecto.
+
+Cada PR mergeado a esta rama generará automáticamente una nueva release.
+
+Solo se realizará el merge en main de cambios previamente aprobados y que hayan pasado por las etapas de desarrollo y revisión en ramas inferiores.
+
 ## Política de issues/incidencias
 ## Gestión del código fuente
 ## Pruebas automáticas

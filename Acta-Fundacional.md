@@ -9,6 +9,20 @@
 
 ## 2. Índice
 
+1. [Participantes](#1-participantes)
+2. [Índice](#2-índice)
+3. [Gestión de conflictos](#3-gestión-de-conflictos)
+4. [Políticas de mensajes de commit](#4-políticas-de-mensajes-de-commit)
+5. [Enumeración de los WorkItems](#enumeración-de-los-workitems)
+6. [Política de ramificación](#política-de-ramificación)
+7. [Política de issues/incidencias](#política-de-issuesincidencias)
+8. [Gestión del código fuente](#gestión-del-código-fuente)
+9. [Pruebas Automáticas](#pruebas-automáticas)
+10. [Automatización de la entrega y despliegue](#automatización-de-la-entrega-y-despliegue)
+11. [Automatización de la integración](#automatización-de-la-integración)
+12. [Plantilla PR](#plantilla-pr)
+13. [Plantilla Issues](#plantilla-issues)
+
 ## 3. Gestión de conflictos
 
 

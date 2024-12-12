@@ -250,16 +250,16 @@ Se empleará **Selenium IDE** para validar el correcto funcionamiento y la exper
 
 Por cada **workitem**, se analizará la cobertura de código utilizando **Codacy**. Esta herramienta proporcionará métricas claras para identificar áreas que requieran mayor atención, asegurando así una cobertura adecuada y una mayor calidad del software.
 
-## 10. Automatización de la entrega y despliegue
+# 10. Automatización de la entrega y despliegue
 
-## 11. Automatización de la integración
+# 11. Automatización de la integración
 Para mantener la calidad del código y garantizar una integración coherente a lo largo del proyecto, se utilizarán **GitHub Actions** como plataforma principal de CI/CD.
 
-### 🎯 Objetivo
+## 🎯 Objetivo
 
 El objetivo de la automatización de la integración es **facilitar a los desarrolladores la incorporación de nuevo código**, automatizar pruebas y todos aquellos procesos repetitivos, con el fin de **trabajar con mayor agilidad y eficiencia en el desarrollo de funcionalidades**. De este modo, evitamos la introducción de errores en la rama principal (**main**) y mantenemos un flujo de trabajo fluido y seguro.
 
-### ⚙️ Workflows
+## ⚙️ Workflows
 
 - **Validación antes de integración en main y develop:**  
   Se configurarán **workflows** que se activarán al intentar fusionar cambios en la rama **main** y **develop**, verificando la calidad del código, la ejecución correcta de las pruebas, que no haya conflictos para los demás desarrolladores y el cumplimiento de los criterios definidos antes de generar una nueva versión.
@@ -270,7 +270,7 @@ El objetivo de la automatización de la integración es **facilitar a los desarr
 - **Despliegue con Docker:**  
   Para el proceso de despliegue, se emplearán **workflows** que, una vez aprobados y validados todos los cambios, construirán y publicarán las imágenes Docker necesarias. De esta forma, garantizamos un entorno de ejecución homogéneo y fácil de replicar en distintos entornos.
 
-## 🚀 Beneficios
+### 🚀 Beneficios
 
 La automatización de la integración con GitHub Actions, junto con el análisis de cobertura de Codacy y la distribución a través de Docker, nos proporcionará un flujo de trabajo más confiable, reduciremos así la intervención manual, también se minimizarán errores y asegura entregas regulares y de calidad.
 

@@ -161,7 +161,146 @@ La gestión de incidencias se realizará mediante una plantilla que detallará l
 
 Se empleará la estrategia de hipótesis-experimento para diagnosticar el origen del error. Una vez identificado, se procederá a su corrección y, tras el merge de los cambios, se analizará el proceso de resolución para mejorar la agilidad y eficacia en futuras incidencias.
 
+> Leer detenidamente el apartado “Plantilla Issues”.
+
 ## Gestión del código fuente
+
+A continuación se describen los aspectos acordados para la gestión del código fuente del proyecto, con el objetivo de trabajar de manera homogénea, ordenada y garantizar la máxima calidad.
+
+### Idioma
+
+- **Inglés**: se utilizará el inglés para el código, los commits, las ramas, las issues y cualquier descripción que se realice.
+
+### Política de versionado
+
+Se utilizará el versionado semántico (MAJOR.MINOR.PATCH):
+
+- **MAJOR**: Se incrementa cuando se rompe la compatibilidad con versiones anteriores.
+- **MINOR**: Se incrementa cuando se añade funcionalidad compatible con la versión MAJOR actual.
+- **PATCH**: Se incrementa cuando se corrigen errores en la versión MAJOR.MINOR actual.
+
+A partir de las versiones establecidas, se crearán las tags y, posteriormente, las releases. Se espera la creación de al menos **dos releases** a lo largo del proyecto.
+
+**Ejemplo:**
+`// MAJOR.MINOR.PATCH 
+2.12.7 
+// 2 -> MAJOR 
+// 12 -> MINOR 
+// 7 -> PATCH`
+
+Se utilizará **Conventional Commits**, una convención en el formato de los mensajes para facilitar su lectura y armonizar el historial del repositorio.
+
+- **fix**: Indica un parche de un error, asociado con la versión PATCH del proyecto.
+- **feat**: Indica la adición de una nueva funcionalidad, asociada con la versión MINOR del proyecto.
+- **BREAKING CHANGE**: En el pie del commit, o usando `!` después del tipo, indica que se rompe la compatibilidad con la versión actual, asociado con la versión MAJOR del proyecto.
+
+
+### Política de pull requests
+
+- Una vez finalizados los cambios en una rama **feature**, para integrarlos en **develop**, se creará una pull request.
+  - La pull request debe ser aprobada con un comentario positivo por **al menos un miembro distinto** al desarrollador de la funcionalidad.
+  - Si no se aprueba, se rechazará la pull request con un comentario explicando el motivo.
+
+- Para integrar los cambios desde **develop** a **main**, se seguirá el mismo proceso, pero deberán aprobarlo positivamente **al menos dos personas**.
+
+> Leer detenidamente el apartado “Plantilla PR”.
+
+
 ## Pruebas automáticas
+
+
 ## Automatización de la entrega y despliegue
 ## Automatización de la integración
+
+# Plantilla PR
+## 📝 Título de la Pull Request
+
+Utiliza la convención de Conventional Commits para el título.  
+**Ejemplo:** `feat: add auth user`
+
+## 📄 Descripción
+
+Proporciona una breve explicación de la Pull Request que incluya:
+- ¿Qué problema o funcionalidad se está abordando?
+- ¿Se han realizado pruebas? ¿Qué se ha probado? ¿Qué tipo de pruebas?
+- Resumen de los cambios más importantes realizados.
+
+**Ejemplo:**  
+*Esta PR implementa la funcionalidad de autenticación de usuarios, permitiendo iniciar sesión con correo electrónico y contraseña. Este cambio es esencial para brindar seguridad y control de acceso al usuario.*  
+*Se han añadido pruebas de integración para la autenticación, evaluando credenciales válidas e inválidas.*
+
+## ➕ Contexto Adicional
+
+Proporciona cualquier información adicional que pueda ser útil para probar los cambios realizados en la rama.
+
+## ✔️ Lista de Verificación (a ser completada por el/los revisor(es))
+
+- [ ] It has been verified that the application is running locally.
+- [ ] It has been verified that the changes are well integrated into the application.
+- [ ] It has been verified that the changes correspond to those requested in the task.
+- [ ] It has been verified that the tests are executed and everything passes correctly.
+
+## 🔗 Issues Relacionados
+
+Referencia a los issues relacionados para facilitar el seguimiento. Utiliza palabras clave para que GitHub los cierre automáticamente si corresponde.
+
+**Ejemplo:**  
+Closes #<nº-issue>
+
+# Plantilla Issues
+Esta plantilla se proporciona en formato YAML en GitHub para issues de tipo bug (incidencia) y feature (funcionalidad), disponibles para seleccionar en *Issues > New issue*.
+
+## 📝 Título del Issue
+
+Usar la convención de Conventional Commits para el título con el tipo entre corchetes.  
+**Ejemplo:** `[feat] WI1-SearchQueries`
+
+## 📄 Descripción
+
+Describe en detalle el propósito del issue usando imperativo. Explica qué se necesita hacer y por qué es necesario.
+
+**Ejemplo:**  
+*Necesitamos implementar un sistema de autenticación de usuarios que permita iniciar sesión con correo electrónico y contraseña.*
+
+## 👣 Pasos a Reproducir (para bugs)
+
+Detalla cada uno de los pasos necesarios para reproducir el error, con el fin de que pueda resolverse de manera más ágil.
+
+## ➕ Contexto Adicional
+
+Proporciona cualquier información adicional que pueda ser útil para resolver la tarea o incidencia.
+
+## 👥 Asignados y Revisores
+
+Especifica quiénes serán los responsables de completar y revisar el issue.  
+**Asignados:** `@usuario1, @usuario2`  
+**Revisores:** `@usuario3`
+
+## 📈 Prioridad
+
+Clasifica la prioridad en el apartado “Importance” en GitHub (definido por el equipo) para que los integrantes puedan organizarse según el impacto y la urgencia. Antes de asignar la prioridad, ten en cuenta:
+
+- ¿Qué tan crítico es para el proyecto? → Impacto  
+- ¿Qué tan pronto se necesita? → Urgencia
+
+**Niveles de prioridad:**
+
+- 🔴 **High**: Alto Impacto - Alta Urgencia. Estas tareas afectan a múltiples áreas y requieren atención inmediata.
+- 🟣 **Medium**: Bajo Impacto - Alta Urgencia. Rápidas de realizar con plazos ajustados. Se abordan después de que las de prioridad High estén controladas.
+- 🟠 **Low**: Alto Impacto - Baja Urgencia. Son necesarias, pero aplazarlas no afectará gravemente el progreso general a corto plazo.
+
+Si se trata de un workitem, se clasifican las issues de la misma forma, teniendo en cuenta también la complejidad del código:
+
+- **Low:** Baja complejidad en el código.
+- **Medium:** Complejidad moderada en el código.
+- **High:** Alta complejidad en el código.
+
+## 🏷️ Labels
+
+Cada issue se clasificará con una de estas etiquetas:
+
+- `bug`: Algo que no funciona como se espera.
+- `ci`: Integración Continua.
+- `documentation`: Mejoras o nuevas incorporaciones en la documentación.
+- `enhancement`: Nueva funcionalidad o petición de mejora.
+- `test`: Nuevas pruebas para validar alguna funcionalidad.

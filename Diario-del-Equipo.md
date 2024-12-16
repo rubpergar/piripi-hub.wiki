@@ -28,9 +28,9 @@
   - Acuerdo 2024-01-04: Una vez aceptadas las tareas por los integrantes, no se permitirá retrasos, desentendimientos o negativa a realizarlas. El incumplimiento conllevará sanciones, que podrán incluir mayor carga de trabajo en otros entregables o incluso la expulsión del grupo, siempre en coordinación con el profesorado.
   - Acuerdo 2024-01-05: Compromiso de todos los integrantes de realizar y finalizar el proyecto con, al menos, la nota mínima establecida.
   - Acuerdo 2024-01-06: En caso de que algún integrante decida abandonar el grupo, los demás integrantes se comprometen a comunicarlo al profesorado o coordinador para buscar una solución que permita cumplir con el alcance del proyecto. Se intentará mantener todos los WIs fijados, y de no ser posible, se eliminará un WI Low.
-  - Acuerdo 2024-01-07: Acuerdo para la (política de commits)[https://github.com/rubpergar/piripi-hub/wiki/Acta-Fundacional#4-pol%C3%ADticas-de-mensajes-de-commit]
-  - Acuerdo 2024-01-08: Acuerdo para la (política de ramas)[https://github.com/rubpergar/piripi-hub/wiki/Acta-Fundacional#pol%C3%ADtica-de-ramificaci%C3%B3n]
-  - Acuerdo 2024-01-09: Acuerdo para la (política de issues/incidencias)[https://github.com/rubpergar/piripi-hub/wiki/Acta-Fundacional#pol%C3%ADtica-de-issuesincidencias]
+  - Acuerdo 2024-01-07: Acuerdo para la [política de commits](https://github.com/rubpergar/piripi-hub/wiki/Acta-Fundacional#4-pol%C3%ADticas-de-mensajes-de-commit)
+  - Acuerdo 2024-01-08: Acuerdo para la [política de ramas](https://github.com/rubpergar/piripi-hub/wiki/Acta-Fundacional#pol%C3%ADtica-de-ramificaci%C3%B3n)
+  - Acuerdo 2024-01-09: Acuerdo para la [política de issues/incidencias](https://github.com/rubpergar/piripi-hub/wiki/Acta-Fundacional#pol%C3%ADtica-de-issuesincidencias)
 
 ## ACTA 2024-02
 - Asistentes: Daniel Alors Romero, José Ramón Baños Botón, Javier Nunes Ruiz, Rubén Pérez Garrido, Sonia María Rus Morales, Julia Sánchez Márquez 

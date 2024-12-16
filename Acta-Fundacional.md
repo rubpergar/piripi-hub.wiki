@@ -42,16 +42,16 @@ Para mantener un historial de commits claro, organizado y consistente, se establ
 
 1. **Tipo:** El tipo es obligatorio y describe la categoría del cambio realizado. Los valores permitidos son:
 
-    `feat`: Incorporación de una nueva funcionalidad.
-    `fix`: Corrección de errores o bugs.
-    `docs`: Cambios relacionados con documentación (e.g., README, comentarios).
-    `style`: Cambios en el formato, espacios, puntos y comas, etc., que no afectan el código funcional.
-    `refactor`: Cambios que mejoran el código sin alterar su comportamiento (e.g., refactorización).
-    `test`: Adición o modificación de pruebas.
-    `chore`: Cambios en tareas de mantenimiento o configuración (e.g., actualizaciones de dependencias).
-    `perf`: Mejoras en el rendimiento.
-    `ci`: Cambios en los procesos de integración continua.
-    `build`: Cambios que afectan el sistema de construcción o dependencias externas.
+    - `feat`: Incorporación de una nueva funcionalidad.
+    - `fix`: Corrección de errores o bugs.
+    - `docs`: Cambios relacionados con documentación (e.g., README, comentarios).
+    - `style`: Cambios en el formato, espacios, puntos y comas, etc., que no afectan el código funcional.
+    - `refactor`: Cambios que mejoran el código sin alterar su comportamiento (e.g., refactorización).
+    - `test`: Adición o modificación de pruebas.
+    - `chore`: Cambios en tareas de mantenimiento o configuración (e.g., actualizaciones de dependencias).
+    - `perf`: Mejoras en el rendimiento.
+    - `ci`: Cambios en los procesos de integración continua.
+    - `build`: Cambios que afectan el sistema de construcción o dependencias externas.
 
 2. **Alcance** (Opcional): Indica la parte específica del proyecto que se ve afectada. Ejemplo: feat(api):.
 

@@ -2,10 +2,10 @@
 | Miembro del equipo      | Horas | Commits | LoC | Test | Issues | WorkItem              |
 |-------------------------|-------|---------|-----|------|--------|-----------------------|
 |ALORS ROMERO, DANIEL     | HH    |   XX    | YY  | ZZ   |  II    |  Rate Datasets        |
-|BAÑOS BOTÓN, JOSÉ RAMÓN  | 55    |   26    |1183 | 13   |  6     |  Remember My Password, Fakenodo |
+|BAÑOS BOTÓN, JOSÉ RAMÓN  | 59    |   26    |1183 | 13   |  6     |  Remember My Password, Fakenodo |
 |NUNES RUIZ, JAVIER       | HH    |   XX    | YY  | ZZ   |  II    |  View User Profile    |
 |PEREZ GARRIDO, RUBÉN     | HH    |   XX    | YY  | ZZ   |  II    |  Search Queries       |
-|RUS MORALES, SONIA MARÍA | 41    |   34    | 758 | 10   |  5     |  Advanced Filtering   |
+|RUS MORALES, SONIA MARÍA | 48    |   34    | 758 | 10   |  5     |  Advanced Filtering   |
 |SÁNCHEZ MÁRQUEZ, JULIA   | HH    |   XX    | YY  | ZZ   |  II    |  Download All Datasets|
 
 

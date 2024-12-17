@@ -1,7 +1,7 @@
 # Indicadores del proyecto
 | Miembro del equipo      | Horas | Commits | LoC   | Test | Issues | WorkItem              |
 |-------------------------|-------|---------|-------|------|--------|-----------------------|
-|ALORS ROMERO, DANIEL     | HH    |   XX    | YY    | ZZ   |  II    |  Rate Datasets        |
+|ALORS ROMERO, DANIEL     | 52    |   44    | 1186  | 8    |  8     |  Rate Datasets        |
 |BAÑOS BOTÓN, JOSÉ RAMÓN  | 59    |   26    |1183   | 13   |  6     |  Remember My Password, Fakenodo |
 |NUNES RUIZ, JAVIER       | HH    |   XX    | YY    | ZZ   |  II    |  View User Profile    |
 |PEREZ GARRIDO, RUBÉN     | HH    |   31    | 517   | 10   |  3     |  Search Queries       |

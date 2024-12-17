@@ -9,7 +9,7 @@
 |SÁNCHEZ MÁRQUEZ, JULIA   | 55    |   36    | 1910  | 10   |  7     |  Download All Datasets|
 
 
-    Horas: número de horas empleadas en el proyecto. Para ello se ha usado la herramienta Clockify, cuyo informe se adjunta aquí: 
+    Horas: número de horas empleadas en el proyecto. Para ello se ha usado la herramienta Clockify, cuyo informe se adjunta aquí: [Ver documento PDF](docs/clockify_report.pdf)
     Commits: solo contar los commits hechos por miembros del equipo, no los commits previos.
     LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros.
     Test: solo contar los test realizados por el equipo nuevos.

@@ -6,7 +6,7 @@
 |NUNES RUIZ, JAVIER       | HH    |   XX    | YY    | ZZ   |  II    |  View User Profile    |
 |PEREZ GARRIDO, RUBÉN     | HH    |   31    | 517   | 10   |  3     |  Search Queries       |
 |RUS MORALES, SONIA MARÍA | 48    |   34    | 758   | 10   |  5     |  Advanced Filtering   |
-|SÁNCHEZ MÁRQUEZ, JULIA   | 61    |   36    | 1910  | 10   |  7     |  Download All Datasets|
+|SÁNCHEZ MÁRQUEZ, JULIA   | 55    |   36    | 1910  | 10   |  7     |  Download All Datasets|
 
 
     Horas: número de horas empleadas en el proyecto. Para ello se ha usado la herramienta Clockify, cuyo informe se adjunta aquí: 

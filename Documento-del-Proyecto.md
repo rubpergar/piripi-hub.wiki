@@ -9,12 +9,17 @@
 |SÁNCHEZ MÁRQUEZ, JULIA   | 55    |   36    | 1910  | 10   |  7     |  Download All Datasets|
 
 
-    Horas: número de horas empleadas en el proyecto. Para ello se ha usado la herramienta Clockify, cuyo informe se adjunta aquí: [Ver documento PDF](docs/clockify_report.pdf)
-    Commits: solo contar los commits hechos por miembros del equipo, no los commits previos.
-    LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros.
-    Test: solo contar los test realizados por el equipo nuevos.
-    Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo.
-    Work Item: principal WI del que se ha hecho cargo el miembro del proyecto.
+Horas: número de horas empleadas en el proyecto. Para ello se ha usado la herramienta Clockify, cuyo informe se adjunta aquí: [Ver documento PDF](docs/clockify_report.pdf)
+
+Commits: solo contar los commits hechos por miembros del equipo, no los commits previos.
+
+LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros.
+
+Test: solo contar los test realizados por el equipo nuevos.
+
+Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo.
+
+Work Item: principal WI del que se ha hecho cargo el miembro del proyecto.
 
 # Resumen ejecutivo
 Este documento presenta el progreso alcanzado en el desarrollo de la plataforma UVLHub, concebida como una solución que mejore la administración de conjuntos de datos científicos. El proyecto pone el foco en la preservación, accesibilidad y calidad de los datos, ofreciendo un entorno modular orientado a la Ciencia Abierta, donde la colaboración y la reutilización de información son ejes centrales.

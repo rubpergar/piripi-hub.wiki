@@ -116,14 +116,6 @@ La rama develop servirá como el punto de integración para todos los cambios im
 
 Todos los desarrolladores deben volcar sus cambios bien implementados y probados en esta rama para que otros compañeros puedan descargarlos y trabajar con ellos.
 
-### 6. **Rama Main**
-
-La rama main será la rama principal del proyecto.
-
-Cada PR mergeado a esta rama generará automáticamente una nueva release.
-
-Solo se realizará el merge en main de cambios previamente aprobados y que hayan pasado por las etapas de desarrollo y revisión en ramas inferiores.
-
 
 ## 7. Política de issues/incidencias
 
@@ -194,6 +186,8 @@ Se utilizará el versionado semántico (MAJOR.MINOR.PATCH):
 - **PATCH**: Se incrementa cuando se corrigen errores en la versión MAJOR.MINOR actual.
 
 A partir de las versiones establecidas, se crearán las tags y, posteriormente, las releases. Se espera la creación de al menos **dos releases** a lo largo del proyecto.
+
+Se realizará una nueva versión cada
 
 **Ejemplo:**
 `// MAJOR.MINOR.PATCH 

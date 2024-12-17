@@ -11,9 +11,10 @@
 
 Horas: número de horas empleadas en el proyecto. Para ello se ha usado la herramienta Clockify, cuyo informe se adjunta aquí: [Ver documento PDF](../blob/develop/docs/clockify_report.pdf)
 
-Commits: solo contar los commits hechos por miembros del equipo, no los commits previos.
+Commits: solo contar los commits hechos por miembros del equipo, no los commits previos. Para obtener esta información hay que ubicarse en "Insights" > "Contributors"
 
-LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros.
+LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros. Esta métrica se puede observar de la misma forma que con los commits.
+![commits](https://github.com/user-attachments/assets/225e4102-8d21-4a41-9c2e-2696eb0a4ab7)
 
 Test: solo contar los test realizados por el equipo nuevos.
 

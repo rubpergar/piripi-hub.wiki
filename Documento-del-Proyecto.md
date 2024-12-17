@@ -17,6 +17,8 @@ Commits: solo contar los commits hechos por miembros del equipo, no los commits 
 LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros. Esta métrica se puede observar de la misma forma que con los commits.
 ![commits](https://github.com/user-attachments/assets/225e4102-8d21-4a41-9c2e-2696eb0a4ab7)
 
+En el caso de Rubén aparece +12k líneas pues fue el creador del repositorio y se le adjudican todas las líneas que requiere esa tarea automáticamente.
+
 Test: solo contar los test realizados por el equipo nuevos.
 
 Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo. Para acceder a las issues creadas hay que dirigirse a "Project" [Pulsa aquí para verlo](https://github.com/users/rubpergar/projects/2)

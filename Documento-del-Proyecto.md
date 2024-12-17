@@ -4,7 +4,7 @@
 |ALORS ROMERO, DANIEL     | HH    |   XX    | YY  | ZZ   |  II    |  Rate Datasets        |
 |BAÑOS BOTÓN, JOSÉ RAMÓN  | 59    |   26    |1183 | 13   |  6     |  Remember My Password, Fakenodo |
 |NUNES RUIZ, JAVIER       | HH    |   XX    | YY  | ZZ   |  II    |  View User Profile    |
-|PEREZ GARRIDO, RUBÉN     | HH    |   XX    | YY  | ZZ   |  II    |  Search Queries       |
+|PEREZ GARRIDO, RUBÉN     | HH    |   31    | 517 | 10   |  3     |  Search Queries       |
 |RUS MORALES, SONIA MARÍA | 48    |   34    | 758 | 10   |  5     |  Advanced Filtering   |
 |SÁNCHEZ MÁRQUEZ, JULIA   | HH    |   XX    | YY  | ZZ   |  II    |  Download All Datasets|
 

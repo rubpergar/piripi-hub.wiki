@@ -187,7 +187,7 @@ Se utilizará el versionado semántico (MAJOR.MINOR.PATCH):
 
 A partir de las versiones establecidas, se crearán las tags y, posteriormente, las releases. Se espera la creación de al menos **dos releases** a lo largo del proyecto.
 
-Se realizará una nueva versión cada
+Se realizará una nueva versión cuando se hayan solventado, implementado y cerrado todas las issues de prioridad high y medium y no existan pull requests abiertas en la rama develop, así como la última pull request haya pasado correctamente todos los workflows.
 
 **Ejemplo:**
 `// MAJOR.MINOR.PATCH 

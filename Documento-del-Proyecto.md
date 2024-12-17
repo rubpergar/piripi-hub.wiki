@@ -9,7 +9,8 @@
 |SÁNCHEZ MÁRQUEZ, JULIA   | 61    |   36    | 1910  | 10   |  7     |  Download All Datasets|
 
 
-Horas: número de horas empleadas en el proyecto. Para ello se ha usado la herramienta Clockify, cuyo informe se adjunta aquí: [Ver documento PDF](../blob/develop/docs/clockify_report.pdf)
+
+Horas: número de horas empleadas en el proyecto. Para ello se ha usado la herramienta Clockify, cuyo informe se adjunta aquí: [Clockify Report](https://github.com/user-attachments/files/18171359/Clockify_Time_Report_Summary_17_09_2024-20_12_2024-1.pdf)
 
 Commits: solo contar los commits hechos por miembros del equipo, no los commits previos. Para obtener esta información hay que ubicarse en "Insights" > "Contributors"
 

@@ -1,15 +1,15 @@
 # Indicadores del proyecto
-| Miembro del equipo      | Horas | Commits | LoC | Test | Issues | WorkItem              |
-|-------------------------|-------|---------|-----|------|--------|-----------------------|
-|ALORS ROMERO, DANIEL     | HH    |   XX    | YY  | ZZ   |  II    |  Rate Datasets        |
-|BAÑOS BOTÓN, JOSÉ RAMÓN  | 59    |   26    |1183 | 13   |  6     |  Remember My Password, Fakenodo |
-|NUNES RUIZ, JAVIER       | HH    |   XX    | YY  | ZZ   |  II    |  View User Profile    |
-|PEREZ GARRIDO, RUBÉN     | HH    |   31    | 517 | 10   |  3     |  Search Queries       |
-|RUS MORALES, SONIA MARÍA | 48    |   34    | 758 | 10   |  5     |  Advanced Filtering   |
-|SÁNCHEZ MÁRQUEZ, JULIA   | HH    |   XX    | YY  | ZZ   |  II    |  Download All Datasets|
+| Miembro del equipo      | Horas | Commits | LoC   | Test | Issues | WorkItem              |
+|-------------------------|-------|---------|-------|------|--------|-----------------------|
+|ALORS ROMERO, DANIEL     | HH    |   XX    | YY    | ZZ   |  II    |  Rate Datasets        |
+|BAÑOS BOTÓN, JOSÉ RAMÓN  | 59    |   26    |1183   | 13   |  6     |  Remember My Password, Fakenodo |
+|NUNES RUIZ, JAVIER       | HH    |   XX    | YY    | ZZ   |  II    |  View User Profile    |
+|PEREZ GARRIDO, RUBÉN     | HH    |   31    | 517   | 10   |  3     |  Search Queries       |
+|RUS MORALES, SONIA MARÍA | 48    |   34    | 758   | 10   |  5     |  Advanced Filtering   |
+|SÁNCHEZ MÁRQUEZ, JULIA   | 61    |   36    | 1910  | 10   |  7     |  Download All Datasets|
 
 
-    Horas: número de horas empleadas en el proyecto.
+    Horas: número de horas empleadas en el proyecto. Para ello se ha usado la herramienta Clockify, cuyo informe se adjunta aquí: 
     Commits: solo contar los commits hechos por miembros del equipo, no los commits previos.
     LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros.
     Test: solo contar los test realizados por el equipo nuevos.

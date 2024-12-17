@@ -10,7 +10,8 @@
 
 
 
-Horas: número de horas empleadas en el proyecto. Para ello se ha usado la herramienta Clockify, cuyo informe se adjunta aquí: [Clockify Report](https://github.com/user-attachments/files/18171359/Clockify_Time_Report_Summary_17_09_2024-20_12_2024-1.pdf)
+Horas: número de horas empleadas en el proyecto. Para ello se ha usado la herramienta Clockify, cuyo informe se adjunta aquí: [Clockify Report](https://github.com/user-attachments/files/18172263/Clockify_Time_Report_Summary_17_09_2024-20_12_2024-2.pdf)
+
 
 Commits: solo contar los commits hechos por miembros del equipo, no los commits previos. Para obtener esta información hay que ubicarse en "Insights" > "Contributors"
 
